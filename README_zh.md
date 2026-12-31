@@ -1,6 +1,6 @@
 <div align="center">
 
-# <img src="assets/logo.svg" height="44" align="top" alt="logo"> Code-as-Models:<br>Weight-Space Programming for Embodied AI
+# Code-as-Models:<br>Weight-Space Programming for Embodied AI
 
 ### 不经训练，由大模型构造机器人网络组件
 

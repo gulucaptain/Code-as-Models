@@ -1,6 +1,6 @@
 <div align="center">
 
-# <img src="assets/logo.svg" height="44" align="top" alt="logo"> Code-as-Models:<br>Weight-Space Programming for Embodied AI
+# Code-as-Models:<br>Weight-Space Programming for Embodied AI
 
 ### Robot Networks Built by an LLM, Without Training
 
