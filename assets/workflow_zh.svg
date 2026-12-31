@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210" viewBox="0 0 1000 210" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Noto Sans SC',Helvetica,Arial,sans-serif">
+<rect width="1000" height="210" rx="16" fill="#F6F7FB"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9AA5CE"/></marker></defs>
+<text x="20" y="34" font-size="16" font-weight="700" fill="#1F2A5C">流程</text>
+<rect x="20.0" y="52" width="147.5" height="132" rx="12" fill="#3F5BD8" stroke="#3F5BD8" stroke-width="1.5"/>
+<circle cx="40.0" cy="74" r="11" fill="#FFD166"/><text x="40.0" y="78.5" font-size="12" font-weight="700" text-anchor="middle" fill="#1F2A5C">0</text>
+<text x="93.75" y="114" font-size="18" font-weight="700" text-anchor="middle" fill="#FFFFFF">先验信息</text>
+<text x="93.75" y="142" font-size="13.5" text-anchor="middle" fill="#E3E8FF">教师、传感器</text>
+<text x="93.75" y="162" font-size="13.5" text-anchor="middle" fill="#E3E8FF">或相机标定</text>
+<line x1="169.5" y1="118" x2="180.5" y2="118" stroke="#9AA5CE" stroke-width="2" marker-end="url(#a)"/>
+<rect x="182.5" y="52" width="147.5" height="132" rx="12" fill="#FFFFFF" stroke="#D5DAEE" stroke-width="1.5"/>
+<circle cx="202.5" cy="74" r="11" fill="#EEF1FD"/><text x="202.5" y="78.5" font-size="12" font-weight="700" text-anchor="middle" fill="#1F2A5C">1</text>
+<text x="256.25" y="114" font-size="18" font-weight="700" text-anchor="middle" fill="#1F2A5C">推导</text>
+<text x="256.25" y="142" font-size="13.5" text-anchor="middle" fill="#5A6485">大模型找出</text>
+<text x="256.25" y="162" font-size="13.5" text-anchor="middle" fill="#5A6485">组件的结构</text>
+<line x1="332.0" y1="118" x2="343.0" y2="118" stroke="#9AA5CE" stroke-width="2" marker-end="url(#a)"/>
+<rect x="345.0" y="52" width="147.5" height="132" rx="12" fill="#FFFFFF" stroke="#D5DAEE" stroke-width="1.5"/>
+<circle cx="365.0" cy="74" r="11" fill="#EEF1FD"/><text x="365.0" y="78.5" font-size="12" font-weight="700" text-anchor="middle" fill="#1F2A5C">2</text>
+<text x="418.75" y="114" font-size="18" font-weight="700" text-anchor="middle" fill="#1F2A5C">写出</text>
+<text x="418.75" y="142" font-size="13.5" text-anchor="middle" fill="#5A6485">写程序计算，</text>
+<text x="418.75" y="162" font-size="13.5" text-anchor="middle" fill="#5A6485">或直接写数值</text>
+<line x1="494.5" y1="118" x2="505.5" y2="118" stroke="#9AA5CE" stroke-width="2" marker-end="url(#a)"/>
+<rect x="507.5" y="52" width="147.5" height="132" rx="12" fill="#FFFFFF" stroke="#D5DAEE" stroke-width="1.5"/>
+<circle cx="527.5" cy="74" r="11" fill="#EEF1FD"/><text x="527.5" y="78.5" font-size="12" font-weight="700" text-anchor="middle" fill="#1F2A5C">3</text>
+<text x="581.25" y="114" font-size="18" font-weight="700" text-anchor="middle" fill="#1F2A5C">网络</text>
+<text x="581.25" y="142" font-size="13.5" text-anchor="middle" fill="#5A6485">标准算子，</text>
+<text x="581.25" y="162" font-size="13.5" text-anchor="middle" fill="#5A6485">权重由构造得来</text>
+<line x1="657.0" y1="118" x2="668.0" y2="118" stroke="#9AA5CE" stroke-width="2" marker-end="url(#a)"/>
+<rect x="670.0" y="52" width="147.5" height="132" rx="12" fill="#FFFFFF" stroke="#9AA5CE" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="690.0" cy="74" r="11" fill="#EEF1FD"/><text x="690.0" y="78.5" font-size="12" font-weight="700" text-anchor="middle" fill="#1F2A5C">4</text>
+<text x="743.75" y="114" font-size="18" font-weight="700" text-anchor="middle" fill="#1F2A5C">修正</text>
+<text x="743.75" y="142" font-size="13.5" text-anchor="middle" fill="#5A6485">可选，看过</text>
+<text x="743.75" y="162" font-size="13.5" text-anchor="middle" fill="#5A6485">闭环运行之后</text>
+<line x1="819.5" y1="118" x2="830.5" y2="118" stroke="#9AA5CE" stroke-width="2" marker-end="url(#a)"/>
+<rect x="832.5" y="52" width="147.5" height="132" rx="12" fill="#3F5BD8" stroke="#3F5BD8" stroke-width="1.5"/>
+<circle cx="852.5" cy="74" r="11" fill="#FFD166"/><text x="852.5" y="78.5" font-size="12" font-weight="700" text-anchor="middle" fill="#1F2A5C">5</text>
+<text x="906.25" y="114" font-size="18" font-weight="700" text-anchor="middle" fill="#FFFFFF">运行</text>
+<text x="906.25" y="142" font-size="13.5" text-anchor="middle" fill="#E3E8FF">机器人系统的</text>
+<text x="906.25" y="162" font-size="13.5" text-anchor="middle" fill="#E3E8FF">其余部分不变</text>
+</svg>
