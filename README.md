@@ -1,10 +1,10 @@
 <div align="center">
 
-# <img src="assets/logo.svg" height="44" align="top" alt="logo"> Code-as-Models
+# <img src="assets/logo.svg" height="44" align="top" alt="logo"> Code-as-Models:<br>Weight-Space Programming for Embodied AI
 
-### Weight-Space Programming for Embodied AI
+### Robot Networks Built by an LLM, Without Training
 
-Robot networks built by an LLM, without training　|　Distillation · Touch · Sim-to-real
+Policy distillation　|　Tactile perception　|　Sim-to-real transfer
 
 <p>
 <a href="#-status-and-citation"><img src="https://img.shields.io/badge/Technical_Report-coming_soon-3F5BD8?style=flat-square&logo=readthedocs&logoColor=white&labelColor=2D3348" alt="Technical report: coming soon"></a>

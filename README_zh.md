@@ -1,10 +1,10 @@
 <div align="center">
 
-# <img src="assets/logo.svg" height="44" align="top" alt="logo"> Code-as-Models
+# <img src="assets/logo.svg" height="44" align="top" alt="logo"> Code-as-Models:<br>Weight-Space Programming for Embodied AI
 
-### 面向具身智能的权重空间编程
+### 不经训练，由大模型构造机器人网络组件
 
-不经训练，由大模型构造机器人网络组件　|　策略蒸馏 · 触觉感知 · Sim-to-Real迁移
+策略蒸馏　|　触觉感知　|　Sim-to-Real迁移
 
 <p>
 <a href="#-状态与引用"><img src="https://img.shields.io/badge/Technical_Report-coming_soon-3F5BD8?style=flat-square&logo=readthedocs&logoColor=white&labelColor=2D3348" alt="技术报告即将发布"></a>
